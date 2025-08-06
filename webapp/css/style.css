@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background: #2b003d;
+    color: white;
+}
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #6a0dad;
+    border-radius: 10px;
+}
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: none;
+    border-radius: 5px;
+}
+button {
+    background: #ff00ff;
+    color: white;
+    font-weight: bold;
+}
+.error {
+    background: #ff4d4d;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+a { color: yellow; }
